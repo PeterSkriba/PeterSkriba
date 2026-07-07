@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 <h1 align="center">Hi there 👋</h1>
 
 <h4 align="center">
-  👨🏻‍💻 Freelance Full Stack Web Developer <br/>
+  👨🏻‍💻 Freelance Full-Stack Developer <br/>
   🎓 MSc in Intelligent Software Systems, FIIT STU
 </h4>
 
@@ -31,7 +31,9 @@ Here are some ideas to get you started:
 
 <br />
 
-<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=peterskriba&theme=dark" alt="peterskriba" /></p>
+<p align="center">
+  More at <a href="https://www.skriba.sk" target="_blank">skriba.sk</a>
+</p>
 
 <br />
 
